@@ -134,7 +134,7 @@ Estimated total actuator mass: Variant 1 = 0.8700 kg, Variant 2 = 0.8773 kg.
 
 - Sheet 1 scale is 1:1; the isometric view is 1:2. Sheet 2 has Section B-B at 1:1 and Detail C at 2:1. Sheet 3 views are 2:1.
 - SolidCraft does not support offset or aligned section views and does not support detail views of section views. The approved fallbacks are used: Section A-A is a straight full section along the 30/210 deg lug axis with a separate Section P-P at 1:2 through planet pin 1; Section D-D is a straight full section through pin bore 1; Section E-E is a straight full section through pocket 1; Detail C is an enlarged full section at 2:1.
-- SolidCraft automatic balloons and parts lists do not group individual bodies of a multi-body part. The Sheet 1 BOM and item callouts are manual equivalents using native drawing notes and leaders. The BOM is a borderless table with the exact 11 items.
+- SolidCraft automatic balloons and parts lists do not group individual bodies of a multi-body part. The Sheet 1 BOM is a manual borderless table with the exact 11 items. Numbered item balloons on the hidden-line-removed isometric view are not shown because internal bodies are not visible in that view; the isometric view carries a note directing internal items to Section A-A and Section P-P.
 - SolidCraft enforces unique datum letters across a multi-sheet drawing, so Sheet 3 uses local datums C and D for the rear bearing shoulder and bearing journal. The Sheet 3 note maps C to the requested A feature and D to the requested B feature.
 - All requested GD&T characteristics were supported: flatness, perpendicularity, position with MMC modifier, total runout, and parallelism.
 
