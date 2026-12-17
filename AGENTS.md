@@ -4,8 +4,8 @@
 
 - Generate variant command JSON: `python3 scripts/gen_revB.py`
 - Validate verification audit: `python3 -m json.tool audit/verification.json > /dev/null`
-- Check merged drawing page count: `gs -q -dNOSAFER -dNODISPLAY -c "(drawings/qdd_v2_drawing_package_revB2.pdf) (r) file runpdfbegin pdfpagecount = quit"`
-- Rebuild the merged package: `pdfunite drawings/QDD-401-ASSY_revB2.pdf drawings/QDD-401-001_revB2.pdf drawings/QDD-401-002_revB2.pdf drawings/qdd_v2_drawing_package_revB2.pdf`
+- Check merged drawing page count: `gs -q -dNOSAFER -dNODISPLAY -c "(drawings/qdd_v2_drawing_package_revB3.pdf) (r) file runpdfbegin pdfpagecount = quit"`
+- Rebuild the merged package: `pdfunite drawings/QDD-401-ASSY_revB3.pdf drawings/QDD-401-001_revB3.pdf drawings/QDD-401-002_revB3.pdf drawings/qdd_v2_drawing_package_revB3.pdf`
 
 ## Conventions
 
@@ -28,7 +28,7 @@
 | `exports/qdd_v2_high_cooling_light/` | Variant 2 assembly STEP export |
 | `screenshots/qdd_v1_baseline/` | Four matched Variant 1 PNG views |
 | `screenshots/qdd_v2_high_cooling_light/` | Four matched Rev B PNG views |
-| `drawings/` | Standalone Rev B2 sheet PDFs and PNGs plus merged package |
+| `drawings/` | Standalone Rev B3 sheet PDFs and PNGs plus merged package |
 | `drawings/archive/` | Earlier combined drawing outputs retained for history |
 | `scripts/` | SolidCraft command batches, variant generator, and cutaway states |
 | `docs/variant_comparison.md` | Variant parameters, masses, DFM notes, drawing package notes |
@@ -43,6 +43,7 @@
 | 3 | STEP exports and matched screenshots for V1 and Rev B | Complete |
 | 4 | Rev B2 standalone drawings, GD&T fixes, 300 DPI visual checks, merged package | Complete |
 | 5 | Repository structure aligned to avionics-liquid-cold-plate layout, README and audit docs | Complete |
+| 6 | Rev B3 targeted drawing cleanup, Sheet 2 and Sheet 3 callout and leader fixes, merged package | Complete |
 
 ## Deep Docs
 

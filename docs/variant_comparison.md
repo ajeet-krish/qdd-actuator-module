@@ -1,7 +1,7 @@
 # QDD Actuator Module Variant Comparison
 
 Last updated: 2026-12-17
-Revision: B (drawing release B2)
+Revision: B (drawing release B3)
 
 ## Variant Parameters
 
@@ -122,10 +122,10 @@ Estimated total actuator mass: Variant 1 = 0.8700 kg, Variant 2 = 0.8773 kg.
 - `screenshots/qdd_v2_high_cooling_light/qdd_v2_high_cooling_light_rear_iso.png`
 - `screenshots/qdd_v2_high_cooling_light/qdd_v2_high_cooling_light_quarter_section_iso.png`
 - `screenshots/qdd_v2_high_cooling_light/qdd_v2_high_cooling_light_section_xz.png`
-- `drawings/QDD-401-ASSY_revB2.pdf` and `.png`
-- `drawings/QDD-401-001_revB2.pdf` and `.png`
-- `drawings/QDD-401-002_revB2.pdf` and `.png`
-- `drawings/qdd_v2_drawing_package_revB2.pdf`
+- `drawings/QDD-401-ASSY_revB3.pdf` and `.png`
+- `drawings/QDD-401-001_revB3.pdf` and `.png`
+- `drawings/QDD-401-002_revB3.pdf` and `.png`
+- `drawings/qdd_v2_drawing_package_revB3.pdf`
 - `drawings/archive/` (earlier combined drawing package outputs)
 - `audit/verification.json`
 - `docs/variant_comparison.md`
@@ -140,10 +140,11 @@ Estimated total actuator mass: Variant 1 = 0.8700 kg, Variant 2 = 0.8773 kg.
 - SolidCraft does not support offset or aligned section views and does not support detail views of section views. The approved fallbacks are used: Section A-A is a straight full section along the 30/210 deg lug axis with a separate Section P-P through planet pin 1; Section D-D is a straight full section through pin bore 1; Section E-E is a straight full section through the lightening pocket; Detail C is an enlarged full section at 1.5:1.
 - SolidCraft automatic balloons and parts lists do not group individual bodies of a multi-body part. The Sheet 1 BOM is a manual borderless table and the numbered item balloons are manual leader notes. The isometric view carries a note directing internal items to Section A-A and Section P-P.
 - Every Feature Control Frame and datum feature flag is attached directly through a leader, extension line, or dimension attachment. No GD&T box is floating.
-- All three sheets were visually inspected at 300 DPI before merging into `drawings/qdd_v2_drawing_package_revB2.pdf`.
+- All three sheets were visually inspected at 300 DPI before merging into `drawings/qdd_v2_drawing_package_revB3.pdf`.
+- Revision B3 updates the Sheet 3 output-hole callout to `6X M5 X 0.8 - 6H X 7.0 DP (Ø4.20 TAP DRILL) ON Ø50.0 BCD`, moves the Flatness leader to the Z = 37.0 rear bearing shoulder, clears the 4.00 CB and 4.50 DP labels from horizontal lines, adds the pin bore H7 limits, and updates the Sheet 2 M3 callout, stacked bearing seat and stator bore text, and 6X M3 leader routing.
 
 ## Notes
 
 - The R2.5 pocket floor fillet remains omitted per the earlier kernel limitation; plan-view R2.5 pocket corner fillets are present in both variants.
 - The planet gear and planet pin quantities in the drawing BOM are grouped as three identical parts per item.
-- The Rev B geometry in `variants/qdd_v2_high_cooling_light.sc` was held unchanged during the Rev B2 drawing rebuild. Final verification measured 15 closed bodies and total volume 194207.66982081253 mm^3.
+- The Rev B geometry in `variants/qdd_v2_high_cooling_light.sc` was held unchanged during the Rev B3 drawing rebuild. Final verification measured 15 closed bodies and total volume 194207.66982081253 mm^3.

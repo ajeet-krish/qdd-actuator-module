@@ -301,28 +301,28 @@
   "drawings": {
     "standard": "ASME Y14.5-2018, ISO 2768-mK general tolerances",
     "sheet_size": "ISO A3 landscape 420 x 297 mm",
-    "release": "Rev B2",
-    "package": "drawings/qdd_v2_drawing_package_revB2.pdf",
+    "release": "Rev B3",
+    "package": "drawings/qdd_v2_drawing_package_revB3.pdf",
     "sheets": [
       {
         "drawing": "QDD-401-ASSY",
         "title": "Hollow-Bore QDD Actuator Assembly",
-        "pdf": "drawings/QDD-401-ASSY_revB2.pdf",
-        "png": "drawings/QDD-401-ASSY_revB2.png",
+        "pdf": "drawings/QDD-401-ASSY_revB3.pdf",
+        "png": "drawings/QDD-401-ASSY_revB3.png",
         "scale": "1:1 main, 0.8:1 Section A-A, 1:2 Section P-P and isometric"
       },
       {
         "drawing": "QDD-401-001",
         "title": "Stator Housing",
-        "pdf": "drawings/QDD-401-001_revB2.pdf",
-        "png": "drawings/QDD-401-001_revB2.png",
+        "pdf": "drawings/QDD-401-001_revB3.pdf",
+        "png": "drawings/QDD-401-001_revB3.png",
         "scale": "0.85:1 Section B-B, 1.5:1 Detail C, 1:2 isometric"
       },
       {
         "drawing": "QDD-401-002",
         "title": "Carrier Output",
-        "pdf": "drawings/QDD-401-002_revB2.pdf",
-        "png": "drawings/QDD-401-002_revB2.png",
+        "pdf": "drawings/QDD-401-002_revB3.pdf",
+        "png": "drawings/QDD-401-002_revB3.png",
         "scale": "1.5:1 all views"
       }
     ],

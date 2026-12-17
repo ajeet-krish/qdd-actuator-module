@@ -46,9 +46,9 @@ A compact hollow-bore quasi-direct-drive (QDD) actuator module modeled as a lock
 
 The QDD actuator is a single-stage planetary actuator with a 4:1 reduction (18T sun gear, three 18T planet gears, 54T ring gear, module 1.25 mm). The rotor shaft is hollow with a continuous Ø14.0 mm central bore so wiring can pass through the module and downstream joint. The output carrier rides on a cross-roller bearing and transfers torque through a flange with six M5 mounting holes on a Ø50.0 mm bolt circle.
 
-The stator housing is the structural and thermal backbone of the assembly. It carries the internal 54T ring gear, the stator core, the front support bearing seats, and an integral fin array for forced or natural convection cooling. Six mounting lugs with Ø4.5 mm through holes on a Ø106.0 mm bolt circle position the module in the parent structure. The stator housing is machined from 6061-T6 aluminum and hard clear anodized; the carrier output is machined from 7075-T6 aluminum and finished with Type III hard black anodize on the wearing surfaces.
+The stator housing is the structural and thermal backbone of the assembly. It carries the internal 54T ring gear, the stator core, the front support bearing seats, and an integral fin array for forced or natural convection cooling. Six mounting lugs with Ø4.5 mm through holes on a Ø106.0 mm bolt circle position the module in the parent structure. The stator housing is machined from 6061-T6 aluminum and Type II clear anodized; the carrier output is machined from 7075-T6 aluminum and finished with Type III hard black anodize on the wearing surfaces.
 
-Revision B is the "high cooling light" variant. It replaces the shorter baseline fin array with a taller, thinner, tighter-pitch fin array and deepens the carrier lightening pockets to reduce carrier mass while keeping the external envelope and mounting interfaces unchanged. The Rev B geometry in `variants/qdd_v2_high_cooling_light.sc` is locked for the drawing release. The final verified solid has 15 closed watertight bodies and a total model volume of 194207.67 mm^3.
+Revision B is the Design for Manufacturing (DFM) release applied across both variants. The common DFM changes include the relocated mounting lugs and rear flange ring, the encoder cap clearance layout, the shared cooling-fin zone, and the two plain annular rotor support bearings. Variant 2 (`qdd_v2_high_cooling_light`) is the selected manufacturing release. It uses the taller, thinner, tighter-pitch 5-fin array and deeper carrier lightening pockets while keeping the external envelope and mounting interfaces unchanged. The Rev B geometry in `variants/qdd_v2_high_cooling_light.sc` is locked for the drawing release. The final verified solid has 15 closed watertight bodies and a total model volume of 194207.67 mm^3.
 
 ---
 
@@ -95,12 +95,12 @@ Revision B is the "high cooling light" variant. It replaces the shorter baseline
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="drawings/QDD-401-ASSY_revB2.png" alt="Sheet 1 QDD-401-ASSY assembly drawing" width="100%"/>
+      <img src="drawings/QDD-401-ASSY_revB3.png" alt="Sheet 1 QDD-401-ASSY assembly drawing" width="100%"/>
       <br/>
       <em>QDD-401-ASSY: assembly, Section A-A, Section P-P, and BOM</em>
     </td>
     <td width="50%" align="center">
-      <img src="drawings/QDD-401-001_revB2.png" alt="Sheet 2 QDD-401-001 stator housing drawing" width="100%"/>
+      <img src="drawings/QDD-401-001_revB3.png" alt="Sheet 2 QDD-401-001 stator housing drawing" width="100%"/>
       <br/>
       <em>QDD-401-001: stator housing, Section B-B, and Detail C</em>
     </td>
@@ -108,7 +108,7 @@ Revision B is the "high cooling light" variant. It replaces the shorter baseline
 </table>
 
 <p align="center">
-  <img src="drawings/QDD-401-002_revB2.png" alt="Sheet 3 QDD-401-002 carrier output drawing" width="100%"/>
+  <img src="drawings/QDD-401-002_revB3.png" alt="Sheet 3 QDD-401-002 carrier output drawing" width="100%"/>
   <br/>
   <em>QDD-401-002: carrier output, front and rear views, Section D-D, and Section E-E</em>
 </p>
@@ -224,7 +224,7 @@ The drawing package is three standalone single-sheet ISO A3 drawings with full b
 - Datum A on the rear bearing shoulder with Flatness 0.015; Parallelism 0.02 | A on the front flange face.
 - Datum B attached to the Ø58.0 h6 bearing journal dimension with Perpendicularity Ø0.015 | A.
 - Position Ø0.02 | A | B under 3X Ø8.00 H7 ON Ø45.0 BCD.
-- Position Ø0.15 | A | B under 6X M4.20 X 7.0 DP ON Ø50.0 BCD.
+- Position Ø0.15 | A | B under 6X M5 X 0.8 - 6H X 7.0 DP ON Ø50.0 BCD.
 
 ### Drawing Package Notes
 
@@ -232,7 +232,7 @@ The drawing package is three standalone single-sheet ISO A3 drawings with full b
 - Section views are straight full sections. The carrier Section E-E is a straight full section through the lightening pocket; Section D-D passes through pin bore 1.
 - Numbered item balloons are implemented as manual leader notes with edge branches because the multibody design does not support native automatic item balloons without converting every body to an assembly component.
 - Every datum feature and feature control frame is attached directly by leader, extension line, or dimension attachment. No GD&T box is floating.
-- Standalone outputs were visually inspected at 300 DPI and merged in sheet order into `drawings/qdd_v2_drawing_package_revB2.pdf`.
+- Standalone outputs were visually inspected at 300 DPI and merged in sheet order into `drawings/qdd_v2_drawing_package_revB3.pdf`.
 
 ---
 
@@ -262,14 +262,15 @@ qdd-actuator-module/
 ├── docs/
 │   └── variant_comparison.md
 ├── drawings/
-│   ├── QDD-401-ASSY_revB2.pdf
-│   ├── QDD-401-ASSY_revB2.png
-│   ├── QDD-401-001_revB2.pdf
-│   ├── QDD-401-001_revB2.png
-│   ├── QDD-401-002_revB2.pdf
-│   ├── QDD-401-002_revB2.png
-│   ├── qdd_v2_drawing_package_revB2.pdf
+│   ├── QDD-401-ASSY_revB3.pdf
+│   ├── QDD-401-ASSY_revB3.png
+│   ├── QDD-401-001_revB3.pdf
+│   ├── QDD-401-001_revB3.png
+│   ├── QDD-401-002_revB3.pdf
+│   ├── QDD-401-002_revB3.png
+│   ├── qdd_v2_drawing_package_revB3.pdf
 │   └── archive/
+│       ├── revB2/ (Rev B2 standalone sheets and merged package)
 │       ├── qdd_v2_drawing_package.pdf
 │       └── qdd_v2_drawings_sheet1_assy.pdf and earlier sheet outputs
 ├── exports/
