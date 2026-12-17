@@ -14,7 +14,7 @@ A compact hollow-bore quasi-direct-drive (QDD) actuator module modeled as a lock
 ## Demo
 
 <p align="center">
-  <img src="qdd_v2_high_cooling_light_quarter_section_iso.png" alt="Rev B high cooling light QDD actuator module quarter section isometric view" width="100%"/>
+  <img src="screenshots/qdd_v2_high_cooling_light/qdd_v2_high_cooling_light_quarter_section_iso.png" alt="Rev B high cooling light QDD actuator module quarter section isometric view" width="100%"/>
 </p>
 
 <p align="center"><em>Rev B high cooling light quarter section: finned stator housing, planetary gearset, cross-roller output bearing, and hollow rotor shaft</em></p>
@@ -22,12 +22,12 @@ A compact hollow-bore quasi-direct-drive (QDD) actuator module modeled as a lock
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="qdd_v2_high_cooling_light_front_iso.png" alt="Rev B front isometric view" width="100%"/>
+      <img src="screenshots/qdd_v2_high_cooling_light/qdd_v2_high_cooling_light_front_iso.png" alt="Rev B front isometric view" width="100%"/>
       <br/>
       <em>Front Isometric View</em>
     </td>
     <td width="50%" align="center">
-      <img src="qdd_v2_high_cooling_light_rear_iso.png" alt="Rev B rear isometric view" width="100%"/>
+      <img src="screenshots/qdd_v2_high_cooling_light/qdd_v2_high_cooling_light_rear_iso.png" alt="Rev B rear isometric view" width="100%"/>
       <br/>
       <em>Rear Isometric View</em>
     </td>
@@ -35,7 +35,7 @@ A compact hollow-bore quasi-direct-drive (QDD) actuator module modeled as a lock
 </table>
 
 <p align="center">
-  <img src="qdd_v2_high_cooling_light_section_xz.png" alt="Rev B XZ section view showing internal stack" width="100%"/>
+  <img src="screenshots/qdd_v2_high_cooling_light/qdd_v2_high_cooling_light_section_xz.png" alt="Rev B XZ section view showing internal stack" width="100%"/>
   <br/>
   <em>XZ Section: axial stack, planetary mesh, hollow bore, and rear bearing seats</em>
 </p>
@@ -48,7 +48,7 @@ The QDD actuator is a single-stage planetary actuator with a 4:1 reduction (18T 
 
 The stator housing is the structural and thermal backbone of the assembly. It carries the internal 54T ring gear, the stator core, the front support bearing seats, and an integral fin array for forced or natural convection cooling. Six mounting lugs with Ø4.5 mm through holes on a Ø106.0 mm bolt circle position the module in the parent structure. The stator housing is machined from 6061-T6 aluminum and hard clear anodized; the carrier output is machined from 7075-T6 aluminum and finished with Type III hard black anodize on the wearing surfaces.
 
-Revision B is the "high cooling light" variant. It replaces the shorter baseline fin array with a taller, thinner, tighter-pitch fin array and deepens the carrier lightening pockets to reduce carrier mass while keeping the external envelope and mounting interfaces unchanged. The Rev B geometry in `qdd_v2_high_cooling_light.sc` is locked for the drawing release. The final verified solid has 15 closed watertight bodies and a total model volume of 194207.67 mm^3.
+Revision B is the "high cooling light" variant. It replaces the shorter baseline fin array with a taller, thinner, tighter-pitch fin array and deepens the carrier lightening pockets to reduce carrier mass while keeping the external envelope and mounting interfaces unchanged. The Rev B geometry in `variants/qdd_v2_high_cooling_light.sc` is locked for the drawing release. The final verified solid has 15 closed watertight bodies and a total model volume of 194207.67 mm^3.
 
 ---
 
@@ -80,12 +80,12 @@ Revision B is the "high cooling light" variant. It replaces the shorter baseline
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="qdd_v1_baseline_quarter_section_iso.png" alt="Variant 1 baseline quarter section" width="100%"/>
+      <img src="screenshots/qdd_v1_baseline/qdd_v1_baseline_quarter_section_iso.png" alt="Variant 1 baseline quarter section" width="100%"/>
       <br/>
       <em>Variant 1 baseline quarter section</em>
     </td>
     <td width="50%" align="center">
-      <img src="qdd_v2_high_cooling_light_quarter_section_iso.png" alt="Variant 2 high cooling light quarter section" width="100%"/>
+      <img src="screenshots/qdd_v2_high_cooling_light/qdd_v2_high_cooling_light_quarter_section_iso.png" alt="Variant 2 high cooling light quarter section" width="100%"/>
       <br/>
       <em>Variant 2 high cooling light quarter section</em>
     </td>
@@ -95,12 +95,12 @@ Revision B is the "high cooling light" variant. It replaces the shorter baseline
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="QDD-401-ASSY_revB2.png" alt="Sheet 1 QDD-401-ASSY assembly drawing" width="100%"/>
+      <img src="drawings/QDD-401-ASSY_revB2.png" alt="Sheet 1 QDD-401-ASSY assembly drawing" width="100%"/>
       <br/>
       <em>QDD-401-ASSY: assembly, Section A-A, Section P-P, and BOM</em>
     </td>
     <td width="50%" align="center">
-      <img src="QDD-401-001_revB2.png" alt="Sheet 2 QDD-401-001 stator housing drawing" width="100%"/>
+      <img src="drawings/QDD-401-001_revB2.png" alt="Sheet 2 QDD-401-001 stator housing drawing" width="100%"/>
       <br/>
       <em>QDD-401-001: stator housing, Section B-B, and Detail C</em>
     </td>
@@ -108,7 +108,7 @@ Revision B is the "high cooling light" variant. It replaces the shorter baseline
 </table>
 
 <p align="center">
-  <img src="QDD-401-002_revB2.png" alt="Sheet 3 QDD-401-002 carrier output drawing" width="100%"/>
+  <img src="drawings/QDD-401-002_revB2.png" alt="Sheet 3 QDD-401-002 carrier output drawing" width="100%"/>
   <br/>
   <em>QDD-401-002: carrier output, front and rear views, Section D-D, and Section E-E</em>
 </p>
@@ -228,11 +228,11 @@ The drawing package is three standalone single-sheet ISO A3 drawings with full b
 
 ### Drawing Package Notes
 
-- Rev B geometry is locked in `qdd_v2_high_cooling_light.sc`; drawing edits do not modify the solid model.
+- Rev B geometry is locked in `variants/qdd_v2_high_cooling_light.sc`; drawing edits do not modify the solid model.
 - Section views are straight full sections. The carrier Section E-E is a straight full section through the lightening pocket; Section D-D passes through pin bore 1.
 - Numbered item balloons are implemented as manual leader notes with edge branches because the multibody design does not support native automatic item balloons without converting every body to an assembly component.
 - Every datum feature and feature control frame is attached directly by leader, extension line, or dimension attachment. No GD&T box is floating.
-- Standalone outputs were visually inspected at 300 DPI and merged in sheet order into `qdd_v2_drawing_package_revB2.pdf`.
+- Standalone outputs were visually inspected at 300 DPI and merged in sheet order into `drawings/qdd_v2_drawing_package_revB2.pdf`.
 
 ---
 
@@ -252,35 +252,84 @@ The drawing package is three standalone single-sheet ISO A3 drawings with full b
 
 ## Project Structure
 
-```
+```text
 qdd-actuator-module/
-|-- README.md                                      # This file
-|-- qdd_v2_high_cooling_light.sc                   # Locked Rev B CAD source
-|-- qdd_v2_high_cooling_light.step                 # Locked Rev B STEP export
-|-- qdd_actuator_master.sc                         # Baseline master model
-|-- qdd_v1_baseline.step                           # Variant 1 STEP export
-|-- qdd_variant_summary.md                         # Variant parameters, masses, DFM notes
-|-- qdd_v2_high_cooling_light_front_iso.png        # Rev B front isometric view
-|-- qdd_v2_high_cooling_light_rear_iso.png         # Rev B rear isometric view
-|-- qdd_v2_high_cooling_light_quarter_section_iso.png
-|-- qdd_v2_high_cooling_light_section_xz.png
-|-- qdd_v1_baseline_front_iso.png                  # Variant 1 comparison images
-|-- qdd_v1_baseline_rear_iso.png
-|-- qdd_v1_baseline_quarter_section_iso.png
-|-- qdd_v1_baseline_section_xz.png
-|-- QDD-401-ASSY_revB2.pdf                         # Standalone Sheet 1
-|-- QDD-401-ASSY_revB2.png
-|-- QDD-401-001_revB2.pdf                          # Standalone Sheet 2
-|-- QDD-401-001_revB2.png
-|-- QDD-401-002_revB2.pdf                          # Standalone Sheet 3
-|-- QDD-401-002_revB2.png
-|-- qdd_v2_drawing_package_revB2.pdf               # Merged three-sheet package
-|-- qdd_v2_drawing_package.pdf                     # Earlier combined release
-|-- qdd_v2_drawings_sheet1_assy.pdf                # Earlier combined sheet outputs
-|-- qdd_v2_drawings_sheet2_housing.pdf
-|-- qdd_v2_drawings_sheet3_carrier.pdf
-|-- .build/                                        # Local verification and preview artifacts
+├── AGENTS.md
+├── README.md
+├── qdd_actuator_master.sc
+├── audit/
+│   └── verification.json
+├── docs/
+│   └── variant_comparison.md
+├── drawings/
+│   ├── QDD-401-ASSY_revB2.pdf
+│   ├── QDD-401-ASSY_revB2.png
+│   ├── QDD-401-001_revB2.pdf
+│   ├── QDD-401-001_revB2.png
+│   ├── QDD-401-002_revB2.pdf
+│   ├── QDD-401-002_revB2.png
+│   ├── qdd_v2_drawing_package_revB2.pdf
+│   └── archive/
+│       ├── qdd_v2_drawing_package.pdf
+│       └── qdd_v2_drawings_sheet1_assy.pdf and earlier sheet outputs
+├── exports/
+│   ├── qdd_v1_baseline/
+│   │   └── qdd_v1_baseline_assembly.step
+│   └── qdd_v2_high_cooling_light/
+│       └── qdd_v2_high_cooling_light_assembly.step
+├── screenshots/
+│   ├── qdd_v1_baseline/
+│   │   ├── qdd_v1_baseline_front_iso.png
+│   │   ├── qdd_v1_baseline_rear_iso.png
+│   │   ├── qdd_v1_baseline_quarter_section_iso.png
+│   │   └── qdd_v1_baseline_section_xz.png
+│   └── qdd_v2_high_cooling_light/
+│       ├── qdd_v2_high_cooling_light_front_iso.png
+│       ├── qdd_v2_high_cooling_light_rear_iso.png
+│       ├── qdd_v2_high_cooling_light_quarter_section_iso.png
+│       └── qdd_v2_high_cooling_light_section_xz.png
+├── scripts/
+│   ├── build_master.json
+│   ├── build_gear_teeth.json
+│   ├── gen_revB.py
+│   └── screenshots/
+│       ├── quarter_cut_revB.json
+│       └── quarter_cut_v1.json
+└── variants/
+    └── qdd_v2_high_cooling_light.sc
 ```
+
+---
+
+## Reproducing the Variants
+
+The saved SolidCraft command batches and helper generator live under `scripts/`.
+
+| Script | Purpose |
+|--------|---------|
+| `scripts/build_master.json` | Saved SolidCraft command timeline for `qdd_actuator_master.sc` (169 commands) |
+| `scripts/build_gear_teeth.json` | Gear tooth-space command batch used with the gear geometry |
+| `scripts/gen_revB.py` | Generates the V1 and V2 variant command JSON from parameterized fin and pocket settings |
+| `scripts/screenshots/quarter_cut_revB.json` | Quarter-cutaway section state for Rev B screenshots |
+| `scripts/screenshots/quarter_cut_v1.json` | Quarter-cutaway section state for Variant 1 screenshots |
+
+```bash
+python3 scripts/gen_revB.py
+python3 -m json.tool audit/verification.json > /dev/null
+```
+
+The parameter generator writes the variant command JSON next to the script. The interactive designs remain in `qdd_actuator_master.sc` and `variants/qdd_v2_high_cooling_light.sc`.
+
+---
+
+## Documentation
+
+| Document | Contents |
+|----------|----------|
+| `docs/variant_comparison.md` | Variant parameter table, DFM changes, mass and volume data, drawing package notes |
+| `audit/verification.json` | Machine-readable body counts, volumes, assigned masses, clearances, and drawing release checks |
+| `AGENTS.md` | Quick commands, conventions, project map, and status |
+| `README.md` | Project overview, CAD build summary, product data, screenshots, drawings, and references |
 
 ---
 

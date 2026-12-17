@@ -1,7 +1,7 @@
-# QDD Actuator Module Variant Summary
+# QDD Actuator Module Variant Comparison
 
-Last updated: 2026-12-16
-Revision: B
+Last updated: 2026-12-17
+Revision: B (drawing release B2)
 
 ## Variant Parameters
 
@@ -111,34 +111,39 @@ Estimated total actuator mass: Variant 1 = 0.8700 kg, Variant 2 = 0.8773 kg.
 ## Deliverables
 
 - `qdd_actuator_master.sc`
-- `qdd_v2_high_cooling_light.sc`
-- `qdd_v1_baseline.step`
-- `qdd_v2_high_cooling_light.step`
-- `qdd_v1_baseline_front_iso.png`
-- `qdd_v1_baseline_rear_iso.png`
-- `qdd_v1_baseline_quarter_section_iso.png`
-- `qdd_v1_baseline_section_xz.png`
-- `qdd_v2_high_cooling_light_front_iso.png`
-- `qdd_v2_high_cooling_light_rear_iso.png`
-- `qdd_v2_high_cooling_light_quarter_section_iso.png`
-- `qdd_v2_high_cooling_light_section_xz.png`
-- `qdd_v2_drawings_sheet1_assy.pdf`
-- `qdd_v2_drawings_sheet2_housing.pdf`
-- `qdd_v2_drawings_sheet3_carrier.pdf`
-- `qdd_v2_drawing_package.pdf`
-- `qdd_v2_drawings_sheet1_assy.png`
-- `qdd_v2_drawings_sheet2_housing.png`
-- `qdd_v2_drawings_sheet3_carrier.png`
+- `variants/qdd_v2_high_cooling_light.sc`
+- `exports/qdd_v1_baseline/qdd_v1_baseline_assembly.step`
+- `exports/qdd_v2_high_cooling_light/qdd_v2_high_cooling_light_assembly.step`
+- `screenshots/qdd_v1_baseline/qdd_v1_baseline_front_iso.png`
+- `screenshots/qdd_v1_baseline/qdd_v1_baseline_rear_iso.png`
+- `screenshots/qdd_v1_baseline/qdd_v1_baseline_quarter_section_iso.png`
+- `screenshots/qdd_v1_baseline/qdd_v1_baseline_section_xz.png`
+- `screenshots/qdd_v2_high_cooling_light/qdd_v2_high_cooling_light_front_iso.png`
+- `screenshots/qdd_v2_high_cooling_light/qdd_v2_high_cooling_light_rear_iso.png`
+- `screenshots/qdd_v2_high_cooling_light/qdd_v2_high_cooling_light_quarter_section_iso.png`
+- `screenshots/qdd_v2_high_cooling_light/qdd_v2_high_cooling_light_section_xz.png`
+- `drawings/QDD-401-ASSY_revB2.pdf` and `.png`
+- `drawings/QDD-401-001_revB2.pdf` and `.png`
+- `drawings/QDD-401-002_revB2.pdf` and `.png`
+- `drawings/qdd_v2_drawing_package_revB2.pdf`
+- `drawings/archive/` (earlier combined drawing package outputs)
+- `audit/verification.json`
+- `docs/variant_comparison.md`
+- `scripts/build_master.json`, `scripts/build_gear_teeth.json`, `scripts/gen_revB.py`
+- `scripts/screenshots/quarter_cut_revB.json`, `scripts/screenshots/quarter_cut_v1.json`
 
 ## Drawing Package Notes
 
-- Sheet 1 scale is 1:1; the isometric view is 1:2. Sheet 2 has Section B-B at 1:1 and Detail C at 2:1. Sheet 3 views are 2:1.
-- SolidCraft does not support offset or aligned section views and does not support detail views of section views. The approved fallbacks are used: Section A-A is a straight full section along the 30/210 deg lug axis with a separate Section P-P at 1:2 through planet pin 1; Section D-D is a straight full section through pin bore 1; Section E-E is a straight full section through pocket 1; Detail C is an enlarged full section at 2:1.
-- SolidCraft automatic balloons and parts lists do not group individual bodies of a multi-body part. The Sheet 1 BOM is a manual borderless table with the exact 11 items. Numbered item balloons on the hidden-line-removed isometric view are not shown because internal bodies are not visible in that view; the isometric view carries a note directing internal items to Section A-A and Section P-P.
-- SolidCraft enforces unique datum letters across a multi-sheet drawing, so Sheet 3 uses local datums C and D for the rear bearing shoulder and bearing journal. The Sheet 3 note maps C to the requested A feature and D to the requested B feature.
-- All requested GD&T characteristics were supported: flatness, perpendicularity, position with MMC modifier, total runout, and parallelism.
+- Sheet 1 QDD-401-ASSY: front base view at 1:1, Section A-A at 0.8:1, Section P-P at 1:2, isometric view at 1:2. Cutting-plane lines A-A and P-P are drawn with directional arrows and letter labels on the front view. Numbered item balloons 1 through 11 are manual leader notes with edge branches and verified non-crossing. The BOM is a manual borderless table with the exact 11 items, UNIT MASS (g) header, and 877.34 g title-block total mass.
+- Sheet 2 QDD-401-001: Section B-B at 0.85:1 and Detail C enlarged full section at 1.5:1. Datum A is on the Z = 30.0 internal bearing shoulder with Flatness 0.015; Datum B is on Ø74.0 H7 BEARING SEAT with Perpendicularity Ø0.015 | A. Position Ø0.025 | A | B sits under Ø76.0 H7 STATOR BORE; Total Runout 0.025 | B has a leader to the internal 54T ring gear; True Position Ø0.20 (M) | A | B sits under 6X Ø4.5 THRU, Ø106 BCD.
+- Sheet 3 QDD-401-002: standalone drawing at 1.5:1 with local Datum A on the rear bearing shoulder and local Datum B on the Ø58.0 h6 BEARING JOURNAL. No C or D datum mapping note. Section D-D passes through pin bore 1 and Section E-E passes through the lightening pocket; both have labeled cutting-plane lines with arrows on the front view.
+- SolidCraft does not support offset or aligned section views and does not support detail views of section views. The approved fallbacks are used: Section A-A is a straight full section along the 30/210 deg lug axis with a separate Section P-P through planet pin 1; Section D-D is a straight full section through pin bore 1; Section E-E is a straight full section through the lightening pocket; Detail C is an enlarged full section at 1.5:1.
+- SolidCraft automatic balloons and parts lists do not group individual bodies of a multi-body part. The Sheet 1 BOM is a manual borderless table and the numbered item balloons are manual leader notes. The isometric view carries a note directing internal items to Section A-A and Section P-P.
+- Every Feature Control Frame and datum feature flag is attached directly through a leader, extension line, or dimension attachment. No GD&T box is floating.
+- All three sheets were visually inspected at 300 DPI before merging into `drawings/qdd_v2_drawing_package_revB2.pdf`.
 
 ## Notes
 
 - The R2.5 pocket floor fillet remains omitted per the earlier kernel limitation; plan-view R2.5 pocket corner fillets are present in both variants.
 - The planet gear and planet pin quantities in the drawing BOM are grouped as three identical parts per item.
+- The Rev B geometry in `variants/qdd_v2_high_cooling_light.sc` was held unchanged during the Rev B2 drawing rebuild. Final verification measured 15 closed bodies and total volume 194207.66982081253 mm^3.

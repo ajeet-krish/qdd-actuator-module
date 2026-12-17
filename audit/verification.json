@@ -1,0 +1,338 @@
+{
+  "project": "Hollow-Bore QDD Actuator Module",
+  "date": "2026-12-17",
+  "units": {
+    "length": "mm",
+    "volume_solid": "mm^3",
+    "area": "mm^2",
+    "mass": "g",
+    "bbox": "mm"
+  },
+  "master": {
+    "file": "qdd_actuator_master.sc",
+    "body_count": 15,
+    "total_volume_mm3": 191438.43964392558,
+    "all_closed": true,
+    "interference_count": 0
+  },
+  "variants": {
+    "qdd_v1_baseline": {
+      "source": null,
+      "note": "Baseline variant geometry matches qdd_actuator_master.sc; STEP export under exports/qdd_v1_baseline.",
+      "step": "exports/qdd_v1_baseline/qdd_v1_baseline_assembly.step",
+      "body_count": 15,
+      "total_volume_mm3": 191438.43964392558,
+      "all_bodies_closed": true,
+      "interference_count": 0,
+      "pairs_checked": 43,
+      "unchecked_count": 0,
+      "assigned_total_mass_g": 869.99,
+      "fin_array_wetted_area_cm2": 120.479,
+      "total_external_air_wetted_area_cm2": 211.364,
+      "overall_bbox_mm": [
+        103.799,
+        118.0,
+        42.0
+      ],
+      "bodies": [
+        {
+          "name": "stator_housing",
+          "material": "6061-T6 Aluminum",
+          "volume_mm3": 61625.65531318442,
+          "closed": true,
+          "faces": 2354,
+          "assigned_mass_g": 177.07
+        },
+        {
+          "name": "stator_core",
+          "material": "Composite copper-iron",
+          "volume_mm3": 30773.267961386322,
+          "closed": true,
+          "faces": 51,
+          "assigned_mass_g": 233.88
+        },
+        {
+          "name": "rotor_sun_shaft",
+          "material": "4340 Steel",
+          "volume_mm3": 15613.267532561917,
+          "closed": true,
+          "faces": 793,
+          "assigned_mass_g": 122.56
+        },
+        {
+          "name": "planet_1",
+          "material": "4340 Steel",
+          "volume_mm3": 2327.425076727972,
+          "closed": true,
+          "faces": 777,
+          "assigned_mass_g": 18.27
+        },
+        {
+          "name": "planet_2",
+          "material": "4340 Steel",
+          "volume_mm3": 2327.4250765997785,
+          "closed": true,
+          "faces": 777,
+          "assigned_mass_g": 18.27
+        },
+        {
+          "name": "planet_3",
+          "material": "4340 Steel",
+          "volume_mm3": 2327.42507659978,
+          "closed": true,
+          "faces": 777,
+          "assigned_mass_g": 18.27
+        },
+        {
+          "name": "planet_pin_1",
+          "material": "4340 Steel",
+          "volume_mm3": 628.3185307179588,
+          "closed": true,
+          "faces": 3,
+          "assigned_mass_g": 4.93
+        },
+        {
+          "name": "planet_pin_2",
+          "material": "4340 Steel",
+          "volume_mm3": 628.318530717959,
+          "closed": true,
+          "faces": 3,
+          "assigned_mass_g": 4.93
+        },
+        {
+          "name": "planet_pin_3",
+          "material": "4340 Steel",
+          "volume_mm3": 628.318530717959,
+          "closed": true,
+          "faces": 3,
+          "assigned_mass_g": 4.93
+        },
+        {
+          "name": "carrier_output",
+          "material": "7075-T6 Aluminum",
+          "volume_mm3": 29019.433386069977,
+          "closed": true,
+          "faces": 181,
+          "assigned_mass_g": 78.22
+        },
+        {
+          "name": "output_bearing",
+          "material": "4340 Steel",
+          "volume_mm3": 11294.088421508382,
+          "closed": true,
+          "faces": 12,
+          "assigned_mass_g": 88.66
+        },
+        {
+          "name": "bearing_retainer_ring",
+          "material": "6061-T6 Aluminum",
+          "volume_mm3": 6810.910041129598,
+          "closed": true,
+          "faces": 10,
+          "assigned_mass_g": 18.39
+        },
+        {
+          "name": "encoder_cap",
+          "material": "6061-T6 Aluminum",
+          "volume_mm3": 24544.320924700973,
+          "closed": true,
+          "faces": 16,
+          "assigned_mass_g": 66.27
+        },
+        {
+          "name": "rotor_bearing_rear",
+          "material": "4340 Steel",
+          "volume_mm3": 1445.1326206513045,
+          "closed": true,
+          "faces": 4,
+          "assigned_mass_g": 11.34
+        },
+        {
+          "name": "rotor_bearing_front",
+          "material": "4340 Steel",
+          "volume_mm3": 1445.1326206513045,
+          "closed": true,
+          "faces": 4,
+          "assigned_mass_g": 11.34
+        }
+      ]
+    },
+    "qdd_v2_high_cooling_light": {
+      "source": "variants/qdd_v2_high_cooling_light.sc",
+      "step": "exports/qdd_v2_high_cooling_light/qdd_v2_high_cooling_light_assembly.step",
+      "body_count": 15,
+      "total_volume_mm3": 194207.66982081253,
+      "all_bodies_closed": true,
+      "interference_count": 0,
+      "pairs_checked": 43,
+      "unchecked_count": 0,
+      "assigned_total_mass_g": 877.34,
+      "fin_array_wetted_area_cm2": 201.131,
+      "total_external_air_wetted_area_cm2": 292.016,
+      "overall_bbox_mm": [
+        103.799,
+        118.0,
+        42.0
+      ],
+      "bodies": [
+        {
+          "name": "stator_housing",
+          "material": "6061-T6 Aluminum",
+          "volume_mm3": 65579.72833980048,
+          "closed": true,
+          "faces": 2360,
+          "assigned_mass_g": 177.07
+        },
+        {
+          "name": "stator_core",
+          "material": "Composite copper-iron",
+          "volume_mm3": 30773.267961386322,
+          "closed": true,
+          "faces": 51,
+          "assigned_mass_g": 233.88
+        },
+        {
+          "name": "rotor_sun_shaft",
+          "material": "4340 Steel",
+          "volume_mm3": 15613.267532561917,
+          "closed": true,
+          "faces": 793,
+          "assigned_mass_g": 122.56
+        },
+        {
+          "name": "planet_1",
+          "material": "4340 Steel",
+          "volume_mm3": 2327.425076727972,
+          "closed": true,
+          "faces": 777,
+          "assigned_mass_g": 18.27
+        },
+        {
+          "name": "planet_2",
+          "material": "4340 Steel",
+          "volume_mm3": 2327.4250765997785,
+          "closed": true,
+          "faces": 777,
+          "assigned_mass_g": 18.27
+        },
+        {
+          "name": "planet_3",
+          "material": "4340 Steel",
+          "volume_mm3": 2327.42507659978,
+          "closed": true,
+          "faces": 777,
+          "assigned_mass_g": 18.27
+        },
+        {
+          "name": "planet_pin_1",
+          "material": "4340 Steel",
+          "volume_mm3": 628.3185307179588,
+          "closed": true,
+          "faces": 3,
+          "assigned_mass_g": 4.93
+        },
+        {
+          "name": "planet_pin_2",
+          "material": "4340 Steel",
+          "volume_mm3": 628.318530717959,
+          "closed": true,
+          "faces": 3,
+          "assigned_mass_g": 4.93
+        },
+        {
+          "name": "planet_pin_3",
+          "material": "4340 Steel",
+          "volume_mm3": 628.318530717959,
+          "closed": true,
+          "faces": 3,
+          "assigned_mass_g": 4.93
+        },
+        {
+          "name": "carrier_output",
+          "material": "7075-T6 Aluminum",
+          "volume_mm3": 27834.59053634087,
+          "closed": true,
+          "faces": 181,
+          "assigned_mass_g": 78.22
+        },
+        {
+          "name": "output_bearing",
+          "material": "4340 Steel",
+          "volume_mm3": 11294.088421508382,
+          "closed": true,
+          "faces": 12,
+          "assigned_mass_g": 88.66
+        },
+        {
+          "name": "bearing_retainer_ring",
+          "material": "6061-T6 Aluminum",
+          "volume_mm3": 6810.910041129598,
+          "closed": true,
+          "faces": 10,
+          "assigned_mass_g": 18.39
+        },
+        {
+          "name": "encoder_cap",
+          "material": "6061-T6 Aluminum",
+          "volume_mm3": 24544.320924700973,
+          "closed": true,
+          "faces": 16,
+          "assigned_mass_g": 66.27
+        },
+        {
+          "name": "rotor_bearing_rear",
+          "material": "4340 Steel",
+          "volume_mm3": 1445.1326206513045,
+          "closed": true,
+          "faces": 4,
+          "assigned_mass_g": 11.34
+        },
+        {
+          "name": "rotor_bearing_front",
+          "material": "4340 Steel",
+          "volume_mm3": 1445.1326206513045,
+          "closed": true,
+          "faces": 4,
+          "assigned_mass_g": 11.34
+        }
+      ]
+    }
+  },
+  "drawings": {
+    "standard": "ASME Y14.5-2018, ISO 2768-mK general tolerances",
+    "sheet_size": "ISO A3 landscape 420 x 297 mm",
+    "release": "Rev B2",
+    "package": "drawings/qdd_v2_drawing_package_revB2.pdf",
+    "sheets": [
+      {
+        "drawing": "QDD-401-ASSY",
+        "title": "Hollow-Bore QDD Actuator Assembly",
+        "pdf": "drawings/QDD-401-ASSY_revB2.pdf",
+        "png": "drawings/QDD-401-ASSY_revB2.png",
+        "scale": "1:1 main, 0.8:1 Section A-A, 1:2 Section P-P and isometric"
+      },
+      {
+        "drawing": "QDD-401-001",
+        "title": "Stator Housing",
+        "pdf": "drawings/QDD-401-001_revB2.pdf",
+        "png": "drawings/QDD-401-001_revB2.png",
+        "scale": "0.85:1 Section B-B, 1.5:1 Detail C, 1:2 isometric"
+      },
+      {
+        "drawing": "QDD-401-002",
+        "title": "Carrier Output",
+        "pdf": "drawings/QDD-401-002_revB2.pdf",
+        "png": "drawings/QDD-401-002_revB2.png",
+        "scale": "1.5:1 all views"
+      }
+    ],
+    "check": "300 DPI PNG visual inspection passed; merged PDF has 3 pages"
+  },
+  "checks": {
+    "closed_watertight_bodies": "PASS for all 15 bodies in Variant 2",
+    "interference_overlaps": "PASS, 0 overlaps",
+    "unchecked_clearance_pairs": "PASS, 0 unchecked",
+    "hollow_bore": "PASS, continuous \u00d814.0 mm",
+    "locked_geometry": "PASS, Variant 2 volume unchanged at 194207.66982081253 mm^3"
+  }
+}

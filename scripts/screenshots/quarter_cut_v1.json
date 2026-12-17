@@ -1,0 +1,6 @@
+{"commands":[
+ {"command":"sketch.create","params":{"plane":"XY","offset":"-5 mm","name":"QuarterCutSketch"}},
+ {"command":"sketch.line","params":{"points":[[0,0],[70,0],[70,70],[0,70]],"closed":true}},
+ {"command":"sketch.finish","params":{}},
+ {"command":"solid.extrude","params":{"distance":"52 mm","operation":"cut","targets":["stator_housing","stator_core","rotor_sun_shaft","planet_1","planet_2","planet_3","planet_pin_1","planet_pin_2","planet_pin_3","carrier_output","output_bearing","bearing_retainer_ring","encoder_cap"],"name":"QuarterCut"}}
+]}
