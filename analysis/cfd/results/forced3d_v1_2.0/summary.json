@@ -1,0 +1,108 @@
+{
+  "id": "qdd_v1_forced3d_2.0ms_330um",
+  "nx": 470,
+  "ny": 227,
+  "nz": 164,
+  "dx_m": 0.00033,
+  "steps": 3200,
+  "h_fin_w_m2k": 2.5825938744091435,
+  "h_barrel_w_m2k": 4.981894967026133,
+  "h_cap_w_m2k": 5.5458511547797515,
+  "h_area_mean_w_m2k": 4.514228665326901,
+  "area_fin_m2": 0.006040247399999999,
+  "area_barrel_m2": 0.004942535399999999,
+  "area_cap_m2": 0.009069300899999997,
+  "q_fin_w": 0.9359703561093451,
+  "q_barrel_w": 1.4773915340165094,
+  "q_cap_w": 3.0178195721586016,
+  "q_total_w": 5.4311814622844565,
+  "flux_drift_pct_final_1000": -11.262725034591476,
+  "max_speed_lattice": 0.14956926,
+  "midfin_slice_z_mm": 16.295,
+  "wall_temp_c": 85.0,
+  "ambient_c": 25.0,
+  "meta": {
+    "case_id": "qdd_v1_forced3d_2.0ms_330um",
+    "case_name": "QDD V1 3D forced crossflow 2.0 m/s",
+    "backend": "GPU-LBM-3D (Metal)",
+    "nx": 470,
+    "ny": 227,
+    "nz": 164,
+    "reynolds": 12294.645754461872,
+    "steps_requested": 3200,
+    "steps_completed": 3200,
+    "max_speed": 0.14956926,
+    "residual": 0.046376456,
+    "cd": -0.77648187,
+    "cl": 1.8883605,
+    "diverged": false,
+    "elapsed_ms": 384576,
+    "flux_history": [
+      {
+        "drift_pct_vs_prev": 0.0,
+        "q_surface_proxy_w": 26.25286117281715,
+        "step": 250
+      },
+      {
+        "drift_pct_vs_prev": -34.18837060364577,
+        "q_surface_proxy_w": 17.277435700993795,
+        "step": 500
+      },
+      {
+        "drift_pct_vs_prev": -19.50609793733056,
+        "q_surface_proxy_w": 13.90728217209863,
+        "step": 750
+      },
+      {
+        "drift_pct_vs_prev": -10.58460760896161,
+        "q_surface_proxy_w": 12.435250925110918,
+        "step": 1000
+      },
+      {
+        "drift_pct_vs_prev": -10.375442846330131,
+        "q_surface_proxy_w": 11.145038572578295,
+        "step": 1250
+      },
+      {
+        "drift_pct_vs_prev": -7.803568913261744,
+        "q_surface_proxy_w": 10.275327807157545,
+        "step": 1500
+      },
+      {
+        "drift_pct_vs_prev": -5.558805895607485,
+        "q_surface_proxy_w": 9.704142279220276,
+        "step": 1750
+      },
+      {
+        "drift_pct_vs_prev": -5.574590451209731,
+        "q_surface_proxy_w": 9.163176090351056,
+        "step": 2000
+      },
+      {
+        "drift_pct_vs_prev": -3.5634266430696955,
+        "q_surface_proxy_w": 8.836653032196095,
+        "step": 2250
+      },
+      {
+        "drift_pct_vs_prev": -4.074054031076429,
+        "q_surface_proxy_w": 8.476643013125672,
+        "step": 2500
+      },
+      {
+        "drift_pct_vs_prev": -3.7618959383649884,
+        "q_surface_proxy_w": 8.157760523905198,
+        "step": 2750
+      },
+      {
+        "drift_pct_vs_prev": -1.8065206636702702,
+        "q_surface_proxy_w": 8.010388894348115,
+        "step": 3000
+      },
+      {
+        "drift_pct_vs_prev": -2.1095579460366274,
+        "q_surface_proxy_w": 7.841405098918958,
+        "step": 3200
+      }
+    ]
+  }
+}

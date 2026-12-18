@@ -348,11 +348,15 @@ The parameter generator writes the variant command JSON next to the script. The 
 
 | Artifact | Contents |
 |----------|----------|
-| `analysis/report/qdd_cfd_fea_report.md` | Full thermal CFD, partitioned CHT, structural FEA, sanity checks, assumptions, and figures |
-| `analysis/results.json` | Machine-readable CFD, thermal, structural, torque-sweep, and sanity-check results |
-| `analysis/plots/` | Six 300 DPI figures covering thermal rating, airflow sweep, carrier trade, fin-array contours, carrier stress, and gear root stress |
-| `analysis/scripts/` | Case generators, mesh builders, CHT loop, CFD post-processing, plotting, and report scripts |
-| `analysis/cfd/cases/` | AK-Vortex natural, forced-section, and full 3D forced case JSON files |
-| `analysis/fea/results/` | CrucibleFEA result JSON and final thermal/solid fields |
+| `analysis/report/qdd_cfd_fea_report.md` | Full upgraded thermal CFD, CHT, structural FEA, verification gates, mesh convergence, sanity checks, and figures |
+| `analysis/results.json` | Machine-readable CFD, natural/radiation, root-found torque sweep, structural, convergence, and area reconciliation data |
+| `analysis/plots/` | Six 300 DPI figures: split thermal rating, exact 120 C airflow sweep, carrier trade, 3D mid-fin slice, carrier stress contour, filleted gear root stress |
+| `analysis/scripts/` | Case generators, 3D CFD post-processing, CHT root-finder, plotting, and report scripts |
+| `analysis/cfd/cases/` | Natural, 2D slice, and 3D 0.33 mm (4 cells across the 1.325 mm gap) forced cases |
+| `analysis/fea/results/` | CrucibleFEA result JSON for bare/ring housing, reversed torque, carrier mesh convergence, filleted gear 3-mesh study, pin, and thermal runs |
 
-Key findings: V2's tighter 1.325 mm fin gap chokes natural convection (fin h falls by 36 percent, matching the Elenbaas channel correction), while forced crossflow makes V2 win with +2.1 percent continuous torque at 2.0 m/s and +6.2 percent at 4.0 m/s. The 7075-T6 carrier survives the 100 Nm shock load with FoS above 7, and the gear tooth root and planet pin remain below yield, though the 74 mm H7 bearing seat ovalization exceeds its 30 um tolerance under the 20 Nm overturning load.
+Natural convection was re-swept at 5, 10, 15 and 25 W with and without linearized radiation (emissivity 0.80 exposed, 0.667 fin-valley cavity). At 25 W, convection-only reaches 289.7 C for both variants; with radiation it drops to 134.5 C (V1) and 119.7 C (V2). Exact 120 C root-found continuous torque at 0 m/s is 1.87 Nm convection-only for both variants and 3.23 / 3.55 Nm with radiation.
+
+The 3D forced 2.0 m/s benchmark uses a 0.33 mm grid (17.5 million cells) with 4 fluid cells across the V2 gap. The 3200-step stable run gives preliminary, viscous-limited h values (fin 2.58 / 1.87 W/m2K for V1/V2) with -11 percent flux drift over the final 1000 steps; the strict <1 percent convergence gate was not met and is documented as an open numerical limitation alongside the lower-relaxation-time instability. The 2D x-z slice remains the dead-cavity lower bound.
+
+Structural upgrades: filleted 18T planet tooth root (r_f = 0.375 mm) converged peak 301 / 602 MPa at 50 / 100 Nm (K_f = 1.75, FoS 1.41), down from 742 MPa sharp corner. Bonded 4340 bearing ring reduces 74 mm H7 bore ovalization from 128 / 94 um to 33 um for V1/V2. Reversed -100 Nm torque gives 108.0 / 103.5 MPa, above +100 Nm results (106.7 / 101.9 MPa), confirming the additive worst-case direction. Reaction equilibrium residuals are below 1e-9 in all structural drivers. V2 carrier mesh convergence coarse/medium/fine: peak VM 54.8 / 68.6 / 73.2 MPa, pocket web 40.9 / 48.2 / 63.5 MPa, torque stiffness 1.972 / 1.872 / 1.830 MNm/rad.

@@ -1,0 +1,12 @@
+{
+  "preset": "coarse",
+  "mesh": "/Users/ajeet/Projects/CAD/qdd-actuator-module/analysis/meshes/gear_fillet_coarse.msh",
+  "nodes": 2276,
+  "tris": 4299,
+  "smin_m": 0.00014,
+  "smax_m": 0.00026,
+  "r_fillet_mm": 0.375,
+  "fillet_center_angle_deg": -7.798768488169841,
+  "fillet_tangent_radius_mm": 10.055775646371977,
+  "fillet_fit_error_mm": 9.769139303283936e-06
+}

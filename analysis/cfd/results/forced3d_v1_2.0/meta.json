@@ -1,0 +1,84 @@
+{
+  "case_id": "qdd_v1_forced3d_2.0ms_330um",
+  "case_name": "QDD V1 3D forced crossflow 2.0 m/s",
+  "backend": "GPU-LBM-3D (Metal)",
+  "nx": 470,
+  "ny": 227,
+  "nz": 164,
+  "reynolds": 12294.645754461872,
+  "steps_requested": 3200,
+  "steps_completed": 3200,
+  "max_speed": 0.14956926,
+  "residual": 0.046376456,
+  "cd": -0.77648187,
+  "cl": 1.8883605,
+  "diverged": false,
+  "elapsed_ms": 384576,
+  "flux_history": [
+    {
+      "drift_pct_vs_prev": 0.0,
+      "q_surface_proxy_w": 26.25286117281715,
+      "step": 250
+    },
+    {
+      "drift_pct_vs_prev": -34.18837060364577,
+      "q_surface_proxy_w": 17.277435700993795,
+      "step": 500
+    },
+    {
+      "drift_pct_vs_prev": -19.50609793733056,
+      "q_surface_proxy_w": 13.90728217209863,
+      "step": 750
+    },
+    {
+      "drift_pct_vs_prev": -10.58460760896161,
+      "q_surface_proxy_w": 12.435250925110918,
+      "step": 1000
+    },
+    {
+      "drift_pct_vs_prev": -10.375442846330131,
+      "q_surface_proxy_w": 11.145038572578295,
+      "step": 1250
+    },
+    {
+      "drift_pct_vs_prev": -7.803568913261744,
+      "q_surface_proxy_w": 10.275327807157545,
+      "step": 1500
+    },
+    {
+      "drift_pct_vs_prev": -5.558805895607485,
+      "q_surface_proxy_w": 9.704142279220276,
+      "step": 1750
+    },
+    {
+      "drift_pct_vs_prev": -5.574590451209731,
+      "q_surface_proxy_w": 9.163176090351056,
+      "step": 2000
+    },
+    {
+      "drift_pct_vs_prev": -3.5634266430696955,
+      "q_surface_proxy_w": 8.836653032196095,
+      "step": 2250
+    },
+    {
+      "drift_pct_vs_prev": -4.074054031076429,
+      "q_surface_proxy_w": 8.476643013125672,
+      "step": 2500
+    },
+    {
+      "drift_pct_vs_prev": -3.7618959383649884,
+      "q_surface_proxy_w": 8.157760523905198,
+      "step": 2750
+    },
+    {
+      "drift_pct_vs_prev": -1.8065206636702702,
+      "q_surface_proxy_w": 8.010388894348115,
+      "step": 3000
+    },
+    {
+      "drift_pct_vs_prev": -2.1095579460366274,
+      "q_surface_proxy_w": 7.841405098918958,
+      "step": 3200
+    }
+  ]
+}

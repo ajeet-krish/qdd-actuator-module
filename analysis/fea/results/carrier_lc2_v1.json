@@ -16,7 +16,11 @@
   "flange_windup_arcmin": 0.18320216,
   "flange_nodes_used": 7544,
   "max_displacement_mm": 0.016570768,
-  "cg_iterations": 1557,
-  "solve_time_ms": 8885.5143,
-  "cg_converged": true
+  "cg_iterations": 1556,
+  "solve_time_ms": 14876.284,
+  "cg_converged": true,
+  "equilibrium_force_residual": 6.0986383e-09,
+  "equilibrium_moment_residual": 1.0308418e-09,
+  "applied_force_n": 1056.6371,
+  "applied_moment_nm": 131.52903
 }

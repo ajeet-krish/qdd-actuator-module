@@ -1,0 +1,116 @@
+{
+  "id": "qdd_v2_forced3d_2.0ms_330um",
+  "name": "QDD V2 3D forced crossflow 2.0 m/s",
+  "dimension": "D3",
+  "backend": "GpuLbm",
+  "grid": {
+    "nx": 470,
+    "ny": 227,
+    "nz": 164,
+    "lx": 0.1551,
+    "ly": 0.07491,
+    "lz": 0.05412
+  },
+  "fluid": {
+    "reynolds": 12294.645754461872,
+    "mach": 0.05,
+    "gamma": 1.4,
+    "t_ref": 298.15,
+    "u_inflow": 0.06
+  },
+  "geometry": [
+    {
+      "id": "geo3d-0",
+      "name": "v2_housing.stl",
+      "visible": true,
+      "kind": {
+        "MeshFile": {
+          "path": "/Users/ajeet/Projects/CAD/qdd-actuator-module/analysis/meshes/v2_housing.stl",
+          "format": "Stl",
+          "scale": 1.0,
+          "offset": [
+            0.07,
+            0.0,
+            0.004
+          ]
+        }
+      }
+    },
+    {
+      "id": "geo3d-1",
+      "name": "v2_encoder_cap.stl",
+      "visible": true,
+      "kind": {
+        "MeshFile": {
+          "path": "/Users/ajeet/Projects/CAD/qdd-actuator-module/analysis/meshes/v2_encoder_cap.stl",
+          "format": "Stl",
+          "scale": 1.0,
+          "offset": [
+            0.07,
+            0.0,
+            0.004
+          ]
+        }
+      }
+    },
+    {
+      "id": "geo3d-2",
+      "name": "v2_carrier_output.stl",
+      "visible": true,
+      "kind": {
+        "MeshFile": {
+          "path": "/Users/ajeet/Projects/CAD/qdd-actuator-module/analysis/meshes/v2_carrier_output.stl",
+          "format": "Stl",
+          "scale": 1.0,
+          "offset": [
+            0.07,
+            0.0,
+            0.004
+          ]
+        }
+      }
+    },
+    {
+      "id": "geo3d-3",
+      "name": "v2_retainer.stl",
+      "visible": true,
+      "kind": {
+        "MeshFile": {
+          "path": "/Users/ajeet/Projects/CAD/qdd-actuator-module/analysis/meshes/v2_retainer.stl",
+          "format": "Stl",
+          "scale": 1.0,
+          "offset": [
+            0.07,
+            0.0,
+            0.004
+          ]
+        }
+      }
+    }
+  ],
+  "boundaries": [],
+  "wall_treatment": "FreeSlip",
+  "inlet_profile": "Uniform",
+  "ref_length": 0.096,
+  "internal_flow": false,
+  "initial_rest": false,
+  "min_tau": 0.55,
+  "thermal": {
+    "ambient_temp": 298.15,
+    "wall_temp": 358.15,
+    "beta": 0.0033540164346805303,
+    "gravity": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "prandtl": 0.71,
+    "delta_t_ref": 60.0,
+    "u_phys": 2.0,
+    "axisymmetric": false,
+    "open_boundaries": false,
+    "inlet_temp": 298.15,
+    "wall_bc": "fixed",
+    "flow_open_sides": true
+  }
+}

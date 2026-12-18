@@ -1,0 +1,130 @@
+{
+  "case_id": "qdd_v1_forced3d_2.0ms_330um",
+  "case_name": "QDD V1 3D forced crossflow 2.0 m/s",
+  "backend": "GPU-LBM-3D (Metal)",
+  "nx": 470,
+  "ny": 227,
+  "nz": 164,
+  "reynolds": 12294.645754461872,
+  "steps_requested": 6500,
+  "steps_completed": 5750,
+  "max_speed": 1.4315579,
+  "residual": 0.0,
+  "cd": null,
+  "cl": null,
+  "diverged": true,
+  "elapsed_ms": 764687,
+  "flux_history": [
+    {
+      "drift_pct_vs_prev": 0.0,
+      "q_surface_proxy_w": 26.25286117281715,
+      "step": 250
+    },
+    {
+      "drift_pct_vs_prev": -34.18837060364577,
+      "q_surface_proxy_w": 17.277435700993795,
+      "step": 500
+    },
+    {
+      "drift_pct_vs_prev": -19.50609793733056,
+      "q_surface_proxy_w": 13.90728217209863,
+      "step": 750
+    },
+    {
+      "drift_pct_vs_prev": -10.58460760896161,
+      "q_surface_proxy_w": 12.435250925110918,
+      "step": 1000
+    },
+    {
+      "drift_pct_vs_prev": -10.375442846330131,
+      "q_surface_proxy_w": 11.145038572578295,
+      "step": 1250
+    },
+    {
+      "drift_pct_vs_prev": -7.803568913261744,
+      "q_surface_proxy_w": 10.275327807157545,
+      "step": 1500
+    },
+    {
+      "drift_pct_vs_prev": -5.558805895607485,
+      "q_surface_proxy_w": 9.704142279220276,
+      "step": 1750
+    },
+    {
+      "drift_pct_vs_prev": -5.574590451209731,
+      "q_surface_proxy_w": 9.163176090351056,
+      "step": 2000
+    },
+    {
+      "drift_pct_vs_prev": -3.5634266430696955,
+      "q_surface_proxy_w": 8.836653032196095,
+      "step": 2250
+    },
+    {
+      "drift_pct_vs_prev": -4.074054031076429,
+      "q_surface_proxy_w": 8.476643013125672,
+      "step": 2500
+    },
+    {
+      "drift_pct_vs_prev": -3.7618959383649884,
+      "q_surface_proxy_w": 8.157760523905198,
+      "step": 2750
+    },
+    {
+      "drift_pct_vs_prev": -1.8065206636702702,
+      "q_surface_proxy_w": 8.010388894348115,
+      "step": 3000
+    },
+    {
+      "drift_pct_vs_prev": -2.311428137273768,
+      "q_surface_proxy_w": 7.825234511539099,
+      "step": 3250
+    },
+    {
+      "drift_pct_vs_prev": -2.186381706537412,
+      "q_surface_proxy_w": 7.654145015685156,
+      "step": 3500
+    },
+    {
+      "drift_pct_vs_prev": -1.2492020100858976,
+      "q_surface_proxy_w": 7.5585292822943275,
+      "step": 3750
+    },
+    {
+      "drift_pct_vs_prev": -1.7421740103586565,
+      "q_surface_proxy_w": 7.426846549572847,
+      "step": 4000
+    },
+    {
+      "drift_pct_vs_prev": -1.3142130117022253,
+      "q_surface_proxy_w": 7.329241965859203,
+      "step": 4250
+    },
+    {
+      "drift_pct_vs_prev": -1.1153129033629652,
+      "q_surface_proxy_w": 7.247497984495282,
+      "step": 4500
+    },
+    {
+      "drift_pct_vs_prev": -1.3172793882744023,
+      "q_surface_proxy_w": 7.152028187379923,
+      "step": 4750
+    },
+    {
+      "drift_pct_vs_prev": -0.8225194836855395,
+      "q_surface_proxy_w": 7.093201362060041,
+      "step": 5000
+    },
+    {
+      "drift_pct_vs_prev": -1.004752836124885,
+      "q_surface_proxy_w": 7.021932220202694,
+      "step": 5250
+    },
+    {
+      "drift_pct_vs_prev": -1.098492832799573,
+      "q_surface_proxy_w": 6.944796798039723,
+      "step": 5500
+    }
+  ],
+  "force_history": []
+}

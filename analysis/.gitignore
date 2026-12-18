@@ -4,3 +4,5 @@ cfd/results/**/*.bin
 cfd/results/**/fields.npz
 fea/results/**/*.vtu
 fea/results/**/temperature_nodes.bin
+cfd/results/**/surface_cp.*
+cfd/results/**/*.npz

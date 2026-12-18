@@ -114,6 +114,39 @@ def export_stl(step_path, names, out_path, curv=20):
     print("STL", os.path.basename(out_path), flush=True)
     gmsh.finalize()
 
+
+def mesh_housing_ring(step_path, out_msh, sz_min, sz_max, curv=3):
+    vols = init_import(step_path)
+    variant = "v1" if "v1_baseline" in step_path else "v2"
+    th = find_volume(vols, VOL["stator_housing"][variant])
+    tb = find_volume(vols, 11294.088421508382)
+    remove = [v for v in vols if v[1] not in (th, tb)]
+    gmsh.model.occ.remove(remove, recursive=True)
+    gmsh.model.occ.synchronize()
+    gmsh.model.occ.fragment([(3, th)], [(3, tb)])
+    gmsh.model.occ.synchronize()
+    mh, mb = None, None
+    for d, t in gmsh.model.getEntities(3):
+        m = gmsh.model.occ.getMass(d, t) * 1e9
+        if abs(m - 11294.088) / 11294.088 < 0.02:
+            mb = t
+        else:
+            mh = t
+    if mh is None or mb is None:
+        raise RuntimeError("housing/bearing fragment identify failed")
+    gmsh.model.addPhysicalGroup(3, [mh], 1, name="housing")
+    gmsh.model.addPhysicalGroup(3, [mb], 2, name="bearing_ring")
+    surfs = [s[1] for s in gmsh.model.getEntities(2)]
+    gmsh.model.addPhysicalGroup(2, surfs, 10, name="boundary_faces")
+    set_mesh(sz_min, sz_max, curv)
+    gmsh.model.mesh.generate(3)
+    gmsh.write(out_msh)
+    n_nodes = len(gmsh.model.mesh.getNodes()[0])
+    et, etags, conns = gmsh.model.mesh.getElements(3)
+    ntet = sum(len(conn)//10 for etp, conn in zip(et, conns) if etp == 11)
+    print(os.path.basename(out_msh), "nodes", n_nodes, "tet10", ntet, "housing", mh, "ring", mb, flush=True)
+    gmsh.finalize()
+
 if __name__ == "__main__":
     only = sys.argv[1] if len(sys.argv) > 1 else "all"
     if only in ("all", "stl"):

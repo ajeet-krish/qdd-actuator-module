@@ -1,0 +1,21 @@
+{
+  "case": "gear_filt_coarse_50nm",
+  "ft_n": 462.96,
+  "fr_n": 168.50366,
+  "face_width_mm": 7.0,
+  "nodes": 2276,
+  "tris": 4299,
+  "max_von_mises_mpa": 296.27176,
+  "root_von_mises_mpa": 296.27176,
+  "worst_x_mm": 9.8571287,
+  "worst_y_mm": -0.99140862,
+  "safety_factor_yield": 2.8689876,
+  "max_displacement_um": 4.8048003,
+  "cg_iterations": 872,
+  "solve_time_ms": 138.80142,
+  "cg_converged": true,
+  "equilibrium_force_residual": 7.3438778e-12,
+  "equilibrium_moment_residual": 3.6406807e-12,
+  "applied_force_n": 492.67174,
+  "applied_moment_nm": 5.4937227
+}

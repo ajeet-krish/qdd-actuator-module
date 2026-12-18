@@ -7,6 +7,10 @@
   "safety_factor_yield": 9.6219117,
   "max_displacement_um": 4.0660925,
   "cg_iterations": 279,
-  "solve_time_ms": 152.96037,
-  "cg_converged": true
+  "solve_time_ms": 131.833,
+  "cg_converged": true,
+  "equilibrium_force_residual": 2.8599567e-11,
+  "equilibrium_moment_residual": 3.2006886e-11,
+  "applied_force_n": 995.96915,
+  "applied_moment_nm": 31.507963
 }
