@@ -140,7 +140,8 @@ def analyze(case_path, res_dir):
 if __name__=='__main__':
     for v in ('v1','v2'):
         cp=os.path.join(REPO,'analysis','cfd','cases',f'forced3d_{v}_2.0.json')
-        rd=os.path.join(REPO,'analysis','cfd','results',f'forced3d_{v}_2.0')
-        if os.path.exists(os.path.join(rd,'theta_3d.bin')):
-            r=analyze(cp,rd)
-            print(v, {k:round(r[k],3) if isinstance(r[k],float) else r[k] for k in ['h_fin_w_m2k','h_barrel_w_m2k','h_cap_w_m2k','h_area_mean_w_m2k','area_fin_m2','area_barrel_m2','area_cap_m2','q_total_w','flux_drift_pct_final_1000']})
+        for suffix in ('','_capped'):
+            rd=os.path.join(REPO,'analysis','cfd','results',f'forced3d_{v}_2.0{suffix}')
+            if os.path.exists(os.path.join(rd,'theta_3d.bin')):
+                r=analyze(cp,rd)
+                print(v, suffix or 'legacy', {k:round(r[k],3) if isinstance(r[k],float) else r[k] for k in ['h_fin_w_m2k','h_barrel_w_m2k','h_cap_w_m2k','h_area_mean_w_m2k','area_fin_m2','area_barrel_m2','area_cap_m2','q_total_w','flux_drift_pct_final_1000']})

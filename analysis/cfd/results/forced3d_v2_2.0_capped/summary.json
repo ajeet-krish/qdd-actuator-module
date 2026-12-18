@@ -1,0 +1,64 @@
+{
+  "id": "qdd_v2_forced3d_2.0ms_330um",
+  "nx": 470,
+  "ny": 227,
+  "nz": 164,
+  "dx_m": 0.00033,
+  "steps": 1000,
+  "h_fin_w_m2k": 2.5536371984690787,
+  "h_barrel_w_m2k": 6.291678718175254,
+  "h_cap_w_m2k": 8.813959893655461,
+  "h_area_mean_w_m2k": 5.252140513300459,
+  "area_fin_m2": 0.010160152199999998,
+  "area_barrel_m2": 0.004887758699999998,
+  "area_cap_m2": 0.006271006499999999,
+  "q_fin_w": 1.5567205560016464,
+  "q_barrel_w": 1.845132443541956,
+  "q_cap_w": 3.316343987031162,
+  "q_total_w": 6.718196986574764,
+  "flux_drift_pct_final_1000": -49.09471229928277,
+  "max_speed_lattice": 0.13183151,
+  "midfin_slice_z_mm": 16.295,
+  "wall_temp_c": 85.0,
+  "ambient_c": 25.0,
+  "meta": {
+    "case_id": "qdd_v2_forced3d_2.0ms_330um",
+    "case_name": "QDD V2 3D forced crossflow 2.0 m/s",
+    "backend": "GPU-LBM-3D (Metal)",
+    "nx": 470,
+    "ny": 227,
+    "nz": 164,
+    "reynolds": 12294.645754461872,
+    "steps_requested": 1000,
+    "steps_completed": 1000,
+    "max_speed": 0.13183151,
+    "residual": 0.04735852,
+    "cd": 3.1262326,
+    "cl": 4.792025,
+    "diverged": false,
+    "elapsed_ms": 288199,
+    "flux_history": [
+      {
+        "drift_pct_vs_prev": 0.0,
+        "q_surface_proxy_w": 16.187407878328283,
+        "step": 250
+      },
+      {
+        "drift_pct_vs_prev": -31.528429692869118,
+        "q_surface_proxy_w": 11.083772366311594,
+        "step": 500
+      },
+      {
+        "drift_pct_vs_prev": -16.500364330216428,
+        "q_surface_proxy_w": 9.25490954433833,
+        "step": 750
+      },
+      {
+        "drift_pct_vs_prev": -10.96351063968496,
+        "q_surface_proxy_w": 8.240246551751579,
+        "step": 1000
+      }
+    ],
+    "force_history": []
+  }
+}

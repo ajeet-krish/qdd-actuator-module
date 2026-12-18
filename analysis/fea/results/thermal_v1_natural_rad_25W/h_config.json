@@ -1,9 +1,9 @@
 {
   "ambient_temp_k": 298.15,
-  "fin_h": 3.4968213218454287,
-  "barrel_h": 3.3031122472772,
-  "cap_h": 5.228527155350377,
+  "fin_h": 3.620732412245206,
+  "barrel_h": 3.4201591886568,
+  "cap_h": 5.413801849529603,
   "radiation_enabled": true,
   "emissivity_exposed": 0.8,
-  "emissivity_cavity": 0.6666667
+  "emissivity_cavity": 0.1574
 }

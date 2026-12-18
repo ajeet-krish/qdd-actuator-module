@@ -33,7 +33,7 @@ def make(variant, speed=2.0, dx=0.00033):
             'ambient_temp': 298.15, 'wall_temp': 358.15, 'beta': 1.0/298.15,
             'gravity': [0.0, 0.0, -9.81], 'prandtl': 0.71, 'delta_t_ref': 60.0,
             'u_phys': speed, 'axisymmetric': False, 'open_boundaries': False,
-            'inlet_temp': 298.15, 'wall_bc': 'fixed', 'flow_open_sides': True
+            'inlet_temp': 298.15, 'wall_bc': 'fixed', 'flow_open_sides': True, 'cap_solid_radius_m': 0.038
         }
     }
     p = os.path.join(OUT, f'forced3d_{variant}_2.0.json')

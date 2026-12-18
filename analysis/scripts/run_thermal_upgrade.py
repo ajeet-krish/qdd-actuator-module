@@ -21,11 +21,12 @@ def load_cfd_h(variant, regime, speed=None):
     s = json.load(open(p))
     return {'ambient_temp_k': AMB, 'fin_h': s['h_fin_w_m2k'], 'barrel_h': s['h_barrel_w_m2k'], 'cap_h': s['h_cap_w_m2k']}
 
-def with_rad(h, enabled):
+EPS_CAV = {'v1': 0.1574, 'v2': 0.0895}
+def with_rad(h, enabled, variant=None):
     h = dict(h)
     h['radiation_enabled'] = bool(enabled)
     h['emissivity_exposed'] = 0.80
-    h['emissivity_cavity'] = 0.6666667
+    h['emissivity_cavity'] = EPS_CAV.get(variant, 0.1574) if variant else 0.1574
     return h
 
 def scale_h(h, factor):
@@ -45,7 +46,7 @@ def solve_driver(variant, power, h, outdir):
     return json.load(open(os.path.join(outdir,'thermal_result.json')))
 
 def solve_power(variant, power, h0, rad, exp, h_guess=None, tmp=None, max_iter=5):
-    h = dict(h_guess) if h_guess else with_rad(scale_h(h0, (60.0/60.0)**exp), rad)
+    h = dict(h_guess) if h_guess else with_rad(scale_h(h0, (60.0/60.0)**exp), rad, variant)
     own_tmp = tmp is None
     if own_tmp:
         tmp = tempfile.mkdtemp(prefix=f'qdd_th_{variant}_')
@@ -53,7 +54,7 @@ def solve_power(variant, power, h0, rad, exp, h_guess=None, tmp=None, max_iter=5
     for it in range(max_iter):
         res = solve_driver(variant, power, h, tmp)
         dT = max(res['mean_surface_temp_c'] - 25.0, 1e-3)
-        h_new = with_rad(scale_h(h0, (dT/60.0)**exp), rad)
+        h_new = with_rad(scale_h(h0, (dT/60.0)**exp), rad, variant)
         rel = max(abs(h_new[k]-h[k])/max(h[k],1e-9) for k in ('fin_h','barrel_h','cap_h'))
         h = h_new
         if rel < 0.01:
@@ -78,7 +79,7 @@ def root_allowable(variant, h0, rad, exp, bracket, target_c=120.0, tol_c=0.3, p_
     # secant/bisection root finder on P_allow for Tmax_core = target_c
     a, b = bracket
     cache = {}
-    h_start = with_rad(scale_h(h0, (95.0/60.0)**exp), rad)
+    h_start = with_rad(scale_h(h0, (95.0/60.0)**exp), rad, variant)
     if p_guess is not None:
         a = max(0.1, 0.82*p_guess); b = max(a*1.15, 1.22*p_guess)
     def ev(P, hg=None):
@@ -120,6 +121,8 @@ def root_allowable(variant, h0, rad, exp, bracket, target_c=120.0, tol_c=0.3, p_
     tau = math.sqrt(P_allow / C120)
     return {'P_allow_w': P_allow, 'Rth_120_c_per_w': rth120, 'tau_cont_nm': tau,
             'T_check_c': res['max_core_temp_c'], 'mean_surface_c': res['mean_surface_temp_c'],
+            'q_radiative_w': res.get('q_radiative_w', 0.0),
+            'q_convective_w': res.get('q_convective_w', 0.0),
             'h_fin': res['h_fin_w_m2k'], 'h_barrel': res['h_barrel_w_m2k'], 'h_cap': res['h_cap_w_m2k'], 'evals': len(cache)}
 
 def save_result(outdir, res):

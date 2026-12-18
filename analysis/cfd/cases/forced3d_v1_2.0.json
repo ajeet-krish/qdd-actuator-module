@@ -111,6 +111,7 @@
     "open_boundaries": false,
     "inlet_temp": 298.15,
     "wall_bc": "fixed",
-    "flow_open_sides": true
+    "flow_open_sides": true,
+    "cap_solid_radius_m": 0.038
   }
 }

@@ -10,7 +10,7 @@
   "max_von_mises_ring_mpa": 97.757883,
   "ring_mode": true,
   "lug_root_max_von_mises_mpa": 53.462153,
-  "safety_factor_yield": 2.8233017,
+  "safety_factor_yield": 4.64132176502942,
   "max_displacement_mm": 0.017640046,
   "bearing_seat_ovalization_um": 33.09534,
   "bearing_seat_ovalization_fourier_um": 1.1438816,
@@ -23,5 +23,7 @@
   "equilibrium_force_residual": 2.9163861e-05,
   "equilibrium_moment_residual": 5.0485376e-06,
   "applied_force_n": 1096.5871,
-  "applied_moment_nm": 131.91965
+  "applied_moment_nm": 131.91965,
+  "housing_fos": 4.64132176502942,
+  "ring_fos": 8.69
 }
