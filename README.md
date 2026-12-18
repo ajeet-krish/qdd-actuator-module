@@ -1,4 +1,4 @@
-# Hollow-Bore QDD Actuator Module (Rev B, High Cooling Light)
+# Hollow-Bore QDD Actuator Module
 
 A compact hollow-bore quasi-direct-drive (QDD) actuator module modeled as a locked 15-body solid in SolidCraft. The module combines a 4:1 single-stage planetary gearset, a continuous central wire pass-through, an integrated cross-roller output bearing, and a finned stator housing designed for high cooling airflow. This project covers the CAD build, variant DFM changes, mass and clearance verification, 3D screenshots, and a three-sheet ASME Y14.5 engineering drawing package.
 
@@ -341,3 +341,18 @@ The parameter generator writes the variant command JSON next to the script. The 
 3. ISO 286-2:2010, *Geometrical product specifications (GPS), ISO code system for tolerances on linear sizes, Tables of standard tolerance classes and limit deviations for holes and shafts*.
 4. Shigley, J.E., Mischke, C.R., Budynas, R.G. *Shigley's Mechanical Engineering Design*, 11th Edition. McGraw-Hill, 2019.
 5. *Machinery's Handbook*, 31st Edition. Industrial Press, 2016.
+
+---
+
+## CFD and FEA Analysis
+
+| Artifact | Contents |
+|----------|----------|
+| `analysis/report/qdd_cfd_fea_report.md` | Full thermal CFD, partitioned CHT, structural FEA, sanity checks, assumptions, and figures |
+| `analysis/results.json` | Machine-readable CFD, thermal, structural, torque-sweep, and sanity-check results |
+| `analysis/plots/` | Six 300 DPI figures covering thermal rating, airflow sweep, carrier trade, fin-array contours, carrier stress, and gear root stress |
+| `analysis/scripts/` | Case generators, mesh builders, CHT loop, CFD post-processing, plotting, and report scripts |
+| `analysis/cfd/cases/` | AK-Vortex natural, forced-section, and full 3D forced case JSON files |
+| `analysis/fea/results/` | CrucibleFEA result JSON and final thermal/solid fields |
+
+Key findings: V2's tighter 1.325 mm fin gap chokes natural convection (fin h falls by 36 percent, matching the Elenbaas channel correction), while forced crossflow makes V2 win with +2.1 percent continuous torque at 2.0 m/s and +6.2 percent at 4.0 m/s. The 7075-T6 carrier survives the 100 Nm shock load with FoS above 7, and the gear tooth root and planet pin remain below yield, though the 74 mm H7 bearing seat ovalization exceeds its 30 um tolerance under the 20 Nm overturning load.

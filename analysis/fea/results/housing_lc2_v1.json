@@ -1,0 +1,20 @@
+{
+  "case": "housing_lc2_v1",
+  "torque_nm": 100,
+  "radial_n": 500,
+  "moment_nm": 20,
+  "nodes": 132147,
+  "tet10": 62281,
+  "max_von_mises_mpa": 107.08347,
+  "lug_root_max_von_mises_mpa": 78.776982,
+  "safety_factor_yield": 2.5774286,
+  "max_displacement_mm": 0.045494509,
+  "bearing_seat_ovalization_um": 127.6051,
+  "bearing_seat_ovalization_fourier_um": 23.39185,
+  "bearing_seat_max_tangential_disp_um": 7.1625928,
+  "h7_tolerance_um": 30.0,
+  "h7_pass": false,
+  "cg_iterations": 11442,
+  "solve_time_ms": 154995.33,
+  "cg_converged": true
+}

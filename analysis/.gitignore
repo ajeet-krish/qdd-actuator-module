@@ -1,0 +1,6 @@
+meshes/*.msh
+meshes/*.stl
+cfd/results/**/*.bin
+cfd/results/**/fields.npz
+fea/results/**/*.vtu
+fea/results/**/temperature_nodes.bin

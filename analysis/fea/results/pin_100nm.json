@@ -1,0 +1,12 @@
+{
+  "case": "pin_100nm",
+  "load_n": 1851.85,
+  "fixed_nodes": 766,
+  "loaded_faces": 111,
+  "max_von_mises_mpa": 176.67911,
+  "safety_factor_yield": 4.8109818,
+  "max_displacement_um": 8.1321412,
+  "cg_iterations": 279,
+  "solve_time_ms": 93.537459,
+  "cg_converged": true
+}

@@ -1,0 +1,161 @@
+{
+  "id": "qdd_v1_natural_85c_250um",
+  "name": "QDD V1 natural convection axisymmetric fin stack, wall 85 C",
+  "dimension": "D2",
+  "backend": "GpuLbm",
+  "grid": {
+    "nx": 560,
+    "ny": 880,
+    "nz": 1,
+    "lx": 0.14,
+    "ly": 0.22,
+    "lz": 0.0
+  },
+  "fluid": {
+    "reynolds": 774.4287169351993,
+    "mach": 0.05,
+    "gamma": 1.4,
+    "t_ref": 298.15,
+    "u_inflow": 0.05
+  },
+  "geometry": [
+    {
+      "id": "geo-revolved-envelope",
+      "name": "Revolved QDD V1 envelope (lugs omitted)",
+      "visible": true,
+      "kind": {
+        "Polygon": {
+          "points": [
+            {
+              "x": 0.0,
+              "y": 0.04
+            },
+            {
+              "x": 0.044,
+              "y": 0.04
+            },
+            {
+              "x": 0.044,
+              "y": 0.045
+            },
+            {
+              "x": 0.044,
+              "y": 0.048
+            },
+            {
+              "x": 0.042,
+              "y": 0.048
+            },
+            {
+              "x": 0.042,
+              "y": 0.0487
+            },
+            {
+              "x": 0.046,
+              "y": 0.0487
+            },
+            {
+              "x": 0.046,
+              "y": 0.0505
+            },
+            {
+              "x": 0.042,
+              "y": 0.0505
+            },
+            {
+              "x": 0.042,
+              "y": 0.052199999999999996
+            },
+            {
+              "x": 0.046,
+              "y": 0.052199999999999996
+            },
+            {
+              "x": 0.046,
+              "y": 0.054
+            },
+            {
+              "x": 0.042,
+              "y": 0.054
+            },
+            {
+              "x": 0.042,
+              "y": 0.0557
+            },
+            {
+              "x": 0.046,
+              "y": 0.0557
+            },
+            {
+              "x": 0.046,
+              "y": 0.0575
+            },
+            {
+              "x": 0.042,
+              "y": 0.0575
+            },
+            {
+              "x": 0.042,
+              "y": 0.0592
+            },
+            {
+              "x": 0.046,
+              "y": 0.0592
+            },
+            {
+              "x": 0.046,
+              "y": 0.061
+            },
+            {
+              "x": 0.042,
+              "y": 0.061
+            },
+            {
+              "x": 0.042,
+              "y": 0.077
+            },
+            {
+              "x": 0.042,
+              "y": 0.08
+            },
+            {
+              "x": 0.031,
+              "y": 0.08
+            },
+            {
+              "x": 0.031,
+              "y": 0.082
+            },
+            {
+              "x": 0.0,
+              "y": 0.082
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "boundaries": [],
+  "wall_treatment": "FreeSlip",
+  "inlet_profile": "Uniform",
+  "ref_length": 0.042,
+  "internal_flow": false,
+  "initial_rest": true,
+  "thermal": {
+    "ambient_temp": 298.15,
+    "wall_temp": 358.15,
+    "beta": 0.0033540164346805303,
+    "gravity": [
+      0.0,
+      -9.81,
+      0.0
+    ],
+    "prandtl": 0.71,
+    "delta_t_ref": 60.0,
+    "u_phys": 0.28795018854833965,
+    "axisymmetric": true,
+    "open_boundaries": true,
+    "inlet_temp": 298.15,
+    "wall_bc": "fixed"
+  }
+}

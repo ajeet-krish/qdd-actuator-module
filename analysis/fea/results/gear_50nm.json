@@ -1,0 +1,17 @@
+{
+  "case": "gear_50nm",
+  "ft_n": 462.96,
+  "fr_n": 168.50366,
+  "face_width_mm": 7.0,
+  "nodes": 3091,
+  "tris": 5862,
+  "max_von_mises_mpa": 370.88667,
+  "root_von_mises_mpa": 370.88667,
+  "worst_x_mm": 9.693596,
+  "worst_y_mm": -0.93315472,
+  "safety_factor_yield": 2.2918052,
+  "max_displacement_um": 5.7299129,
+  "cg_iterations": 240,
+  "solve_time_ms": 14568.938,
+  "cg_converged": true
+}

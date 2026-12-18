@@ -1,0 +1,22 @@
+{
+  "case": "carrier_lc1_v1",
+  "torque_nm": 50,
+  "radial_n": 500,
+  "moment_nm": 20,
+  "nodes": 56270,
+  "tet10": 34392,
+  "max_von_mises_mpa": 64.118575,
+  "pocket_web_max_von_mises_mpa": 39.261254,
+  "pocket_web_worst_x_mm": -18.528493,
+  "pocket_web_worst_y_mm": -5.8992575,
+  "pocket_web_worst_z_mm": 41.8125,
+  "safety_factor_yield": 7.8448406,
+  "torsional_stiffness_nm_per_rad": 1856904.8,
+  "flange_twist_rad": 2.6926528e-05,
+  "flange_windup_arcmin": 0.092566586,
+  "flange_nodes_used": 7544,
+  "max_displacement_mm": 0.016436572,
+  "cg_iterations": 1554,
+  "solve_time_ms": 9452.6228,
+  "cg_converged": true
+}
